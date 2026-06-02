@@ -321,14 +321,16 @@ Keep global state minimal.
 
 # Preferred Libraries
 
-| Concern              | Preferred Library |
-| -------------------- | ----------------- |
-| Client Data Fetching | TanStack Query    |
-| State Management     | Jotai             |
-| Forms                | React Hook Form   |
-| Routing (SPA)        | React Router      |
-| Date & Time          | day.js            |
-| Monitoring           | Sentry            |
+| Concern              | Preferred Library  |
+| -------------------- | ------------------ |
+| Client Data Fetching | TanStack Query     |
+| State Management     | Jotai              |
+| Forms                | React Hook Form    |
+| Routing (SPA)        | React Router       |
+| Date & Time          | day.js             |
+| Utility Helpers      | lodash             |
+| Reusable Hooks       | @uidotdev/usehooks |
+| Monitoring           | Sentry             |
 
 ---
 
